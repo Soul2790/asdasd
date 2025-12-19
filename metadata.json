@@ -1,0 +1,17 @@
+{
+  "name": "Staked Ryuk",
+  "symbol": "RYUK",
+  "description": "A unit of the ryuk network",
+  "image": "https://media.discordapp.net/attachments/1125212571197247548/1451694479693053952/image.png?ex=69471b57&is=6945c9d7&hm=85338cca382cc671ccf438ee064cf47d9f823e3b8bfcd739eb1cea17ad2f9c06",
+  "external_url": "https://www.quark.com/",
+  "attributes": [],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://media.discordapp.net/attachments/1125212571197247548/1451694479693053952/image.png?ex=69471b57&is=6945c9d7&hm=85338cca382cc671ccf438ee064cf47d9f823e3b8bfcd739eb1cea17ad2f9c06",
+        "type": "image/png"
+      }
+    ],
+    "category": "currency"
+  }
+}
